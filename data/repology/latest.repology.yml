@@ -1,51 +1,25 @@
-- repo: nix_stable_24_05
+- repo: gnuguix
   srcname: jnv
+  binname: jnv
   visiblename: jnv
-  version: 0.2.2
+  version: 0.6.2
   origversion: null
   status: outdated
-  summary: Interactive JSON filter using jq
-  maintainers:
-    - hi@neal.codes
-    - nahamu@gmail.com
-  licenses:
-    - MIT
-- repo: macports
-  srcname: textproc/jnv
-  binname: jnv
+  summary: JSON navigator and interactive jq filter editor
+- repo: homebrew
+  srcname: jnv
   visiblename: jnv
   version: 0.7.1
   origversion: null
   status: newest
-  summary: interactive JSON filter using jq
-  maintainers:
-    - herbygillot@github
-  licenses:
-    - MIT
-  categories:
-    - textproc
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: jnv
-  binname: jnv
-  visiblename: jnv
-  version: 0.7.1
-  origversion: 0.7.1-1
-  status: newest
   summary: Interactive JSON filter using jq
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
+- repo: homebrew
   srcname: jnv
-  binname: jnv
   visiblename: jnv
-  version: 0.7.1
-  origversion: 0.7.1-1
-  status: newest
+  version: HEAD
+  origversion: null
+  status: rolling
   summary: Interactive JSON filter using jq
-  licenses:
-    - MIT
 - repo: altsisyphus
   srcname: jnv
   binnames:
@@ -99,28 +73,42 @@
     - yuri@freebsd.org
   categories:
     - textproc
-- repo: gnuguix
-  srcname: jnv
+- repo: macports
+  srcname: textproc/jnv
   binname: jnv
-  visiblename: jnv
-  version: 0.6.2
-  origversion: null
-  status: outdated
-  summary: JSON navigator and interactive jq filter editor
-- repo: homebrew
-  srcname: jnv
   visiblename: jnv
   version: 0.7.1
   origversion: null
   status: newest
-  summary: Interactive JSON filter using jq
-- repo: homebrew
+  summary: interactive JSON filter using jq
+  maintainers:
+    - herbygillot@github
+  licenses:
+    - MIT
+  categories:
+    - textproc
+- repo: manjaro_stable
+  subrepo: extra
   srcname: jnv
+  binname: jnv
   visiblename: jnv
-  version: HEAD
-  origversion: null
-  status: rolling
+  version: 0.7.1
+  origversion: 0.7.1-1
+  status: newest
   summary: Interactive JSON filter using jq
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: jnv
+  binname: jnv
+  visiblename: jnv
+  version: 0.7.1
+  origversion: 0.7.1-1
+  status: newest
+  summary: Interactive JSON filter using jq
+  licenses:
+    - MIT
 - repo: manjaro_unstable
   subrepo: extra
   srcname: jnv
@@ -130,6 +118,18 @@
   origversion: 0.7.1-1
   status: newest
   summary: Interactive JSON filter using jq
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: jnv
+  visiblename: jnv
+  version: 0.2.2
+  origversion: null
+  status: outdated
+  summary: Interactive JSON filter using jq
+  maintainers:
+    - hi@neal.codes
+    - nahamu@gmail.com
   licenses:
     - MIT
 - repo: nix_stable_24_11
