@@ -47,12 +47,12 @@ Total: **2,336** lines of code across **22** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-04 | 0 | 1 | 2 | 0 | 0 | 2 |
-| 90d | 2026-09-04 | 0 | 3 | 2 | 0 | 0 | 5 |
-| last180d | 2026-06-06 | 0 | 4 | 11 | 1 | 0 | 7 |
-| 360d | 2025-12-08 | 3 | 13 | 12 | 4 | 2 | 125 |
-| last720d | 2024-12-13 | 7 | 31 | 12 | 10 | 10 | 269 |
+| 30d | 2026-11-04 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 0 | 1 | 2 | 0 | 0 | 0 |
+| 90d | 2026-09-05 | 0 | 3 | 2 | 0 | 0 | 0 |
+| last180d | 2026-06-07 | 0 | 4 | 11 | 1 | 0 | 0 |
+| 360d | 2025-12-09 | 3 | 13 | 12 | 4 | 2 | 0 |
+| last720d | 2024-12-14 | 7 | 31 | 12 | 10 | 10 | 269 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for jnv lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T23:39:02Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T12:52:45Z._
