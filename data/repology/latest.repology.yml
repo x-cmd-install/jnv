@@ -1,22 +1,15 @@
-- repo: pkgsrc_current
-  srcname: textproc/jnv
-  binname: jnv
-  visiblename: textproc/jnv
-  version: 0.7.1
-  origversion: null
-  status: newest
-  summary: Interactive JSON viewer and jq filter editor
-  maintainers:
-    - nonaka@netbsd.org
-  categories:
-    - textproc
-- repo: crates_io
+- repo: nix_stable_25_11
   srcname: jnv
   visiblename: jnv
-  version: 0.7.1
+  version: 0.6.1
   origversion: null
-  status: newest
-  summary: JSON navigator and interactive filter leveraging jq
+  status: outdated
+  summary: Interactive JSON filter using jq
+  maintainers:
+    - hi@neal.codes
+    - nahamu@gmail.com
+  licenses:
+    - MIT
 - repo: altsisyphus
   srcname: jnv
   binnames:
@@ -51,12 +44,19 @@
   origversion: null
   status: newest
   summary: Interactive JSON filter using jq
+- repo: crates_io
+  srcname: jnv
+  visiblename: jnv
+  version: 0.7.1
+  origversion: null
+  status: newest
+  summary: JSON navigator and interactive filter leveraging jq
 - repo: freebsd
   srcname: textproc/jnv
   binname: jnv
   visiblename: textproc/jnv
   version: 0.7.1
-  origversion: 0.7.1_5
+  origversion: 0.7.1_6
   status: newest
   summary: Interactive JSON filter using jq
   maintainers:
@@ -168,18 +168,6 @@
     - nahamu@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_25_11
-  srcname: jnv
-  visiblename: jnv
-  version: 0.6.1
-  origversion: null
-  status: outdated
-  summary: Interactive JSON filter using jq
-  maintainers:
-    - hi@neal.codes
-    - nahamu@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: jnv
   visiblename: jnv
@@ -229,6 +217,18 @@
   categories:
     - textproc
 - repo: pkgsrc_2026_3
+  srcname: textproc/jnv
+  binname: jnv
+  visiblename: textproc/jnv
+  version: 0.7.1
+  origversion: null
+  status: newest
+  summary: Interactive JSON viewer and jq filter editor
+  maintainers:
+    - nonaka@netbsd.org
+  categories:
+    - textproc
+- repo: pkgsrc_current
   srcname: textproc/jnv
   binname: jnv
   visiblename: textproc/jnv
