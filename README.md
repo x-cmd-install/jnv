@@ -14,11 +14,11 @@ x install jnv
 
 ## Code insight
 
-Total: **2,336** lines of code across **22** files in the top 5 languages.
+Total: **2,468** lines of code across **22** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,719 | 80 | 206 | 14 |
+| Rust | 1,851 | 81 | 219 | 14 |
 | Json | 233 | 0 | 0 | 1 |
 | Svg | 196 | 0 | 0 | 2 |
 | Toml | 181 | 120 | 47 | 4 |
@@ -32,27 +32,27 @@ Total: **2,336** lines of code across **22** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.1` (2026-04-01)
-- **Last commit**: 2026-10-24
+- **Last commit**: 2026-12-28
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 6,149 · **Forks**: 82 · **Open issues**: 54 · **Contributors**: 14
+- **Stars**: 6,150 · **Forks**: 82 · **Open issues**: 54 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 56 · **Open PRs**: 13 · **Closed issues**: 33 · **Open issues**: 21 · **Commits**: 384
+- **Releases**: 18 · **Merged PRs**: 58 · **Open PRs**: 11 · **Closed issues**: 35 · **Open issues**: 19 · **Commits**: 388
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-29 | 0 | 1 | 3 | 0 | 0 | 2 |
-| last180d | 2026-07-01 | 0 | 4 | 4 | 0 | 0 | 7 |
-| 360d | 2026-01-02 | 3 | 13 | 13 | 4 | 2 | 124 |
-| last720d | 2025-01-07 | 5 | 28 | 13 | 10 | 9 | 244 |
+| 30d | 2026-11-29 | 0 | 2 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-30 | 0 | 2 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-30 | 0 | 3 | 1 | 0 | 0 | 4 |
+| last180d | 2026-07-02 | 0 | 6 | 2 | 0 | 0 | 9 |
+| 360d | 2026-01-03 | 3 | 15 | 11 | 4 | 2 | 126 |
+| last720d | 2025-01-08 | 5 | 30 | 11 | 12 | 7 | 248 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for jnv lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T04:40:45Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T05:51:18Z._
