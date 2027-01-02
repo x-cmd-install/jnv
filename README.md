@@ -37,7 +37,7 @@ Total: **2,468** lines of code across **22** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,151 · **Forks**: 82 · **Open issues**: 54 · **Contributors**: 16
+- **Stars**: 6,150 · **Forks**: 82 · **Open issues**: 54 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **2,468** lines of code across **22** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-11-02 | 0 | 2 | 0 | 0 | 0 | 2 |
-| 90d | 2026-10-03 | 0 | 3 | 1 | 0 | 0 | 4 |
-| last180d | 2026-07-05 | 0 | 6 | 2 | 0 | 0 | 9 |
-| 360d | 2026-01-06 | 3 | 15 | 11 | 4 | 2 | 126 |
-| last720d | 2025-01-11 | 5 | 29 | 11 | 12 | 7 | 238 |
+| 30d | 2026-12-03 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-11-03 | 0 | 2 | 0 | 0 | 0 | 2 |
+| 90d | 2026-10-04 | 0 | 3 | 1 | 0 | 0 | 4 |
+| last180d | 2026-07-06 | 0 | 6 | 2 | 0 | 0 | 9 |
+| 360d | 2026-01-07 | 3 | 15 | 11 | 4 | 2 | 126 |
+| last720d | 2025-01-12 | 5 | 29 | 11 | 12 | 7 | 236 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for jnv lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T05:16:43Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T04:46:44Z._
